@@ -145,3 +145,13 @@ HERO
 .hero p{
 
     font-size:1.2
+   ...last line of your current CSS
+
+/* ==========================
+   MOBILE NAVIGATION
+========================== */
+
+@media (max-width: 768px) {
+
+    ...
+}
